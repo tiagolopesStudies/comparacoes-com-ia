@@ -18,6 +18,8 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@huggingface/transformers": "^3.7.6"
+    "@google/genai": "^1.29.1",
+    "@huggingface/transformers": "^3.7.6",
+    "dotenv": "^17.2.3"
   }
 }
